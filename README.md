@@ -33,15 +33,17 @@ token's `light` or `dark` value from the active scheme, so switching between
 Light and Dark repaints immediately and the layer is removed cleanly when the
 plugin unloads.
 
-The layer overrides 128 tokens:
+The layer overrides 143 tokens:
 
 - the complete `--dsw-static-*` scale, which every semantic `--dsw-alias-*`
   token references — including hover washes, menus, code surfaces, and
   scrollbars;
 - semantic tokens that carry literal colors: borders, translucent menus and
-  masks, links, toolbar fills, file-diff surfaces, and thinking gradients;
-- the Shiki syntax tokens;
-- onboarding surfaces and the welcome gradients.
+  masks, links, toolbar fills, file-diff surfaces, the file-upload progress
+  track, and thinking gradients;
+- the Shiki syntax tokens and the JSON tree palette;
+- onboarding surfaces and the welcome gradients;
+- the macOS sidebar tint, wash, and glass surfaces.
 
 The static ramp is mode-aware: in light mode low indices are Snow Storm
 surfaces and high indices are Polar Night ink; in dark mode the same indices
@@ -59,7 +61,7 @@ choices meaningful in both schemes without rewriting all aliases.
 
 ## Compatibility
 
-- DSH `>=0.2.1-rc.2 <0.3.0-0` (declared in `engines.dsh`).
+- DSH `>=0.2.1-rc.2 <0.4.0-0` (declared in `engines.dsh`; admits 0.3.x).
 - Depends on the `theme` client service provided by
   `@deepseek-ai/dsh-client-ui-theme`; `dsh.client.inject` declares the module
   dependency.
