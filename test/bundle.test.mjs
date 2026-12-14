@@ -75,6 +75,11 @@ test('apply registers one token layer with light/dark pairs', () => {
   assert.equal(tokens['--dsw-alias-link'].dark, '#88C0D0');
   assert.equal(tokens['--dsw-static-neutral-bluish-950'].light, '#2E3440');
   assert.equal(tokens['--dsw-static-neutral-bluish-950'].dark, '#2E3440');
+  // Tokens DSH 0.3.0 added outside the static ramp must stay repainted.
+  assert.equal(tokens['--dsw-alias-json-tree-string'].light, '#5F7F4D');
+  assert.equal(tokens['--dsw-alias-json-tree-string'].dark, '#A3BE8C');
+  assert.equal(tokens['--dsw-specific-file-upload-track'].light, '#2E344014');
+  assert.equal(tokens['--dsw-specific-sidebar-wash-top'].dark, '#88C0D014');
 });
 
 test('host half is a no-op plugin with a diagnostic name', async () => {
