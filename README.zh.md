@@ -27,13 +27,15 @@ dsh plugin --profile web remove dsh-web-theme-nord
 变量写到 `<body>` 上，并按当前配色方案选择每个 token 的 `light` 或 `dark` 值，因此切换浅色/深色会立即
 重绘，插件卸载时整层覆盖也会被干净地移除。
 
-覆盖 128 个 token：
+覆盖 143 个 token：
 
 - 完整的 `--dsw-static-*` 色阶，所有语义 `--dsw-alias-*` token 都引用它——悬停底色、菜单、代码块与
   滚动条随之改变；
-- 带字面颜色的语义 token：边框、半透明菜单与遮罩、链接、工具栏填充、文件 diff 背景、思考渐变；
-- Shiki 语法高亮 token；
-- 引导页表面与欢迎页渐变。
+- 带字面颜色的语义 token：边框、半透明菜单与遮罩、链接、工具栏填充、文件 diff 背景、文件上传进度条、
+  思考渐变；
+- Shiki 语法高亮 token 与 JSON 树配色；
+- 引导页表面与欢迎页渐变；
+- macOS 侧栏的着色、渐变洗色与玻璃质感表面。
 
 静态色阶按模式分别映射：浅色模式下低序号是 Snow Storm 表面、高序号是 Polar Night 墨色；深色模式下
 同一序号翻转成 Snow Storm 墨色与 Polar Night 表面。这样无需重写全部别名 token，原有别名选择在两套
@@ -50,7 +52,7 @@ dsh plugin --profile web remove dsh-web-theme-nord
 
 ## 兼容性
 
-- DSH `>=0.2.1-rc.2 <0.3.0-0`（见 `engines.dsh`）。
+- DSH `>=0.2.1-rc.2 <0.4.0-0`（见 `engines.dsh`，兼容 0.3.x）。
 - 依赖 `@deepseek-ai/dsh-client-ui-theme` 提供的 `theme` 客户端服务；`dsh.client.inject` 已声明模块依赖。
 - 不需要宿主侧服务，不注册设置项，不访问网络。
 
