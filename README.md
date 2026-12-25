@@ -61,7 +61,7 @@ choices meaningful in both schemes without rewriting all aliases.
 
 ## Compatibility
 
-- DSH `>=0.2.1-rc.2 <0.4.0-0` (declared in `engines.dsh`; admits 0.3.x).
+- DSH `>=0.2.1-rc.2 <0.5.0-0` (declared in `engines.dsh`; admits 0.3.x and 0.4.x).
 - Depends on the `theme` client service provided by
   `@deepseek-ai/dsh-client-ui-theme`; `dsh.client.inject` declares the module
   dependency.
