@@ -52,7 +52,7 @@ dsh plugin --profile web remove dsh-web-theme-nord
 
 ## 兼容性
 
-- DSH `>=0.2.1-rc.2 <0.4.0-0`（见 `engines.dsh`，兼容 0.3.x）。
+- DSH `>=0.2.1-rc.2 <0.5.0-0`（见 `engines.dsh`，兼容 0.3.x 与 0.4.x）。
 - 依赖 `@deepseek-ai/dsh-client-ui-theme` 提供的 `theme` 客户端服务；`dsh.client.inject` 已声明模块依赖。
 - 不需要宿主侧服务，不注册设置项，不访问网络。
 
